@@ -3,8 +3,8 @@ class Pinviz < Formula
 
   desc "Generate Raspberry Pi GPIO wiring diagrams from YAML/JSON configs"
   homepage "https://nordstad.github.io/PinViz/"
-  url "https://files.pythonhosted.org/packages/28/e9/f4abea4b2fcbd7c07e390880e1b7cff8bc22d479a97902f0f679373104e5/pinviz-0.21.0.tar.gz"
-  sha256 "248a2361e459e01ebe37f6cbd1e7bbf45f854920e550c6a25b6acadbb33940de"
+  url "https://files.pythonhosted.org/packages/16/f9/7f64df8a3625f5081ff2cf526bb6b4c50bc6e91b5caa20b768d32dbd6c7b/pinviz-0.22.0.tar.gz"
+  sha256 "631c6f3113ce97fe8c7ffe609190e92bc02b23da49b788758abc01901f8cb740"
   license "MIT"
 
   depends_on "rust" => :build # required for pydantic-core and rpds-py
